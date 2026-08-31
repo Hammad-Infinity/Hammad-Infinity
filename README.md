@@ -26,9 +26,6 @@ I'm a passionate backend developer from Pakistan, aspiring to excel in backend t
 
 ![Top Languages](https://gh-stats.com/api/top-langs/?username=Hammad-Infinity)
 
-### 🏆 My Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Hammad-Infinity&theme=onedark&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 ### 📫 How to reach me:
 
