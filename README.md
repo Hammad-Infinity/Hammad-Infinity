@@ -10,9 +10,6 @@ I'm a passionate backend developer from Pakistan, aspiring to excel in backend t
 - 2026 Goals: Contribute more to Open Source and secure a scholarship/internship
 - Fun fact: I turn coffee into clean code ☕
 
-<!-- Developer Coding Image -->
-<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
-
 ### My Skills & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
